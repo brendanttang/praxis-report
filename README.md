@@ -4,6 +4,8 @@ This is a temporary repository of the source files for our praxis design report.
 
 I am completely aware it is bad practice to commit my compiled pdf, however I do not care.
 
+> Wow this is my only public repo thats kinda sad
+
 ## Suggest an edit
 
 _Instructions written by Opus 5.5_
