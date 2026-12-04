@@ -8,7 +8,7 @@ I am completely aware it is bad practice to commit my compiled pdf, however I do
 
 ## Suggest an edit
 
-_Instructions written by Opus 5.5_
+_Instructions written by Opus 5.5, if you want to avoid the trouble please just install LaTeX on your own device and clone this repo_
 
 > [!NOTE] 
 > If you have LaTeX already installed on your device these instructions are likely of no use to you. Please give me your email and I will add you as a contributor. 
